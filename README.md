@@ -19,8 +19,9 @@ Play both in the browser before downloading: https://almighty.you/game-character
 ## Using them
 
 - **Godot 4**: drop the `.glb` into your project. The clips show up in the imported scene's `AnimationPlayer`.
-- **Unity**: import the `.fbx` (binary FBX 7.4, textures embedded); the clips come in as animation takes.
-- **Unreal Engine**: import the `.fbx` as a Skeletal Mesh with animations.
+- **Unity**: import the `.fbx` (binary FBX 7.4, textures embedded); extract textures in the Materials tab and the clips come in as animation takes.
+- **Unreal Engine 5**: import the `.fbx` as a Skeletal Mesh with animations.
+- **Roblox Studio**: use **Import 3D** with the `.glb` or `.fbx` (both are under 10K triangles with embedded PBR textures and a bound skeleton).
 - **Blender**: File > Import > glTF 2.0 (`.glb`), or FBX.
 - **three.js / Babylon.js**: load the `.glb` with `GLTFLoader` or `SceneLoader`; the clips are in `gltf.animations`.
 
@@ -33,11 +34,11 @@ More views:
 ![Orc Cook attack](images/orc-attack.jpg)
 ![War Boar](images/boar-side.jpg)
 
-## Need your own characters?
+## Need custom characters or props for your game?
 
-Send one picture or concept per character and get rigged, animated GLB and FBX files back within 48 hours: https://almighty.you/game-characters
-
-Free browser tools for these formats (convert GLB, FBX, OBJ, USDZ and VRM, compress, view; nothing is uploaded): https://almighty.you/tools
+- **Done-for-you rigged characters ($29 each, 10 for $299)**: send one picture per character and get textured, rigged, animated GLB + FBX files back within 48 hours: https://almighty.you/game-characters
+- **Generate your own in Almighty Studio ($5 one-time for 6 models, no signup wall)**: direct Stripe checkout, credits never expire, full GLB, Web GLB, Draco GLB, Mixamo-ready FBX & STL with commercial rights: https://almighty.you/pricing#packs
+- **Free browser 3D file tools**: convert GLB, FBX, OBJ, USDZ, STL, 3MF & VRM, merge Mixamo animations, compress GLBs (runs locally, nothing uploaded): https://almighty.you/tools
 
 ## License
 
