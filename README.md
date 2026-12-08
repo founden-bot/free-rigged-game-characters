@@ -43,3 +43,12 @@ More views:
 ## License
 
 [CC0 1.0 Universal](LICENSE). Copy, modify and use them anywhere, including in commercial games, without asking or giving credit.
+
+## Drop-in Engine Playback Scripts
+
+Copy-paste runnable scripts included in `examples/`:
+- **Godot 4 (GDScript):** `examples/godot4/orc_cook.gd` ([full guide](https://almighty.you/guides/import-animated-glb-godot))
+- **Unity (C#):** `examples/unity/OrcCookClipSwitcher.cs` ([full guide](https://almighty.you/guides/import-glb-fbx-unity))
+- **Roblox Studio (Luau):** `examples/roblox/OrcCookAnimator.luau` ([full guide](https://almighty.you/guides/import-glb-fbx-roblox))
+- **Three.js (TypeScript):** `examples/threejs/loadOrcCook.ts` ([full guide](https://almighty.you/mixamo-three-js))
+- **Babylon.js (TypeScript):** `examples/babylonjs/loadOrcCook.ts` ([full guide](https://almighty.you/guides/import-animated-glb-babylonjs))
