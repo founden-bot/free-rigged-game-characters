@@ -53,3 +53,13 @@ Copy-paste runnable scripts included in `examples/`:
 - **Roblox Studio (Luau):** `examples/roblox/OrcCookAnimator.luau` ([full guide](https://almighty.you/guides/import-glb-fbx-roblox))
 - **Three.js (TypeScript):** `examples/threejs/loadOrcCook.ts` ([full guide](https://almighty.you/mixamo-three-js))
 - **Babylon.js (TypeScript):** `examples/babylonjs/loadOrcCook.ts` ([full guide](https://almighty.you/guides/import-animated-glb-babylonjs))
+## Free Zero-Upload Browser 3D Tools
+
+Need to inspect, convert, or optimize a 3D model locally in your browser (zero server upload, no account)?
+
+- **[GLB Compressor](https://almighty.you/glb-compressor)**: Draco geometry + WebP texture compression (typically 70% to 90% smaller WebGL downloads)
+- **[Mixamo & FBX to GLB](https://almighty.you/mixamo-to-glb)**: Merge a character FBX with multiple Mixamo animation clips into one animated GLB
+- **[FBX to GLB](https://almighty.you/fbx-to-glb)** & **[GLB to FBX](https://almighty.you/glb-to-fbx)**: Convert rigged, animated models between game engines and the web
+- **[Blender .blend to GLB](https://almighty.you/blend-to-glb)** & **[Source .mdl to GLB](https://almighty.you/mdl-to-glb)**: Open native `.blend` and `.mdl` files right in the browser
+- **[GLB Texture Extractor](https://almighty.you/glb-texture-extractor)**: Inspect and export embedded PBR maps as PNG or ZIP
+- **[All 120+ Free Browser 3D Tools](https://almighty.you/tools)**: CAD (STEP/IGES), 3MF, STL splitter/repair/merger, VRM/PMX avatar tools, and 3D printing calculators
