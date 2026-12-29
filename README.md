@@ -37,7 +37,7 @@ More views:
 ## Need custom characters or props for your game?
 
 - **Done-for-you rigged characters ($29 each, 10 for $299)**: send one picture per character and get textured, rigged, animated GLB + FBX files back within 48 hours: https://almighty.you/game-characters
-- **Generate your own in Almighty Studio ($5 one-time for 6 models, no signup wall)**: direct Stripe checkout, credits never expire, full GLB, Web GLB, Draco GLB, Mixamo-ready FBX & STL with commercial rights: https://almighty.you/pricing#packs
+- **Generate your own in Almighty Studio ($5 one-time for 3 models, no signup wall)**: direct Stripe checkout, credits valid for 12 months, full GLB, Web GLB, Draco GLB, Mixamo-ready FBX & STL with commercial rights: https://almighty.you/pricing#packs
 - **Free browser 3D file tools**: convert GLB, FBX, OBJ, USDZ, STL, 3MF & VRM, merge Mixamo animations, compress GLBs (runs locally, nothing uploaded): https://almighty.you/tools
 
 ## License
