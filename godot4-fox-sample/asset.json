@@ -1,0 +1,24 @@
+{
+  "file": "character.glb",
+  "sha256": "2732557ed39de11340398665c2310fd260ab9063ceb2f842a239c548e3b59cd3",
+  "bones": 65,
+  "clips": [
+    "Walk",
+    "Jog",
+    "Sprint",
+    "Jump start",
+    "Jump in the air",
+    "Jump land",
+    "Idle",
+    "Hit in the chest",
+    "Death",
+    "Punch cross"
+  ],
+  "textures": 5,
+  "source": "Fox adventurer",
+  "license": "CC0-1.0",
+  "terms": "https://almighty.you/legal/terms#game-characters",
+  "revision": "2026-12-31",
+  "animations": "Quaternius Universal Animation Libraries 1 and 2, CC0-1.0",
+  "generatedWithAI": true
+}
