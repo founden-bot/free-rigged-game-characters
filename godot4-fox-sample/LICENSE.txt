@@ -1,0 +1,44 @@
+Almighty | Fox adventurer · CC0 game sample | 2026-12-31
+
+Almighty · Terms of Service, section 8
+https://almighty.you/legal/terms#game-characters
+
+The Fox adventurer, Silver mage and Dwarf blacksmith game samples (the -game.glb and -game.fbx files and the GLB in their sample projects) are released under CC0 1.0. You may edit and distribute them commercially without credit. Other formats, including free VRM avatars, have their own terms. The separate game license covers a character you buy.
+
+This record covers the sample game model. It is not proof of a purchase.
+
+Instant game maker and game samples
+The instant game maker fits motions from Quaternius’s Universal Animation Libraries 1 and 2 to the rig. CC0 1.0 allows commercial use, editing and distribution of those motions without credit. Mixamo-style joint names are a naming convention. These clips do not come from Adobe.
+
+Custom orders use the motions supplied for that order. The CC0 statement about the instant maker does not extend to custom motions.
+
+If you add your own clips
+Adobe permits Mixamo characters and animations in commercial games. Keep any Mixamo files you add within your project team. Exclude raw files from public repositories, asset packs and templates. Converting or merging them does not change their license. Check separate permissions before exposing reusable files in a browser game or mod kit.
+
+Steam Content Survey, pre-generated content. Edit this example to describe your actual game.
+We used AI tools during development to create a character model, its textures and rig. The game loads the finished asset. It does not generate this character at runtime.
+
+Records checked 2026-12-31 · https://almighty.you/game-character-license
+Tripo API Service Terms, §§2.3, 5.1 to 5.3, 6.1 and 7.1
+developers.tripo3d.ai/en/terms
+
+Tripo Acceptable Use Policy, §§1 to 6
+www.tripo3d.ai/acceptable-use-policy
+
+OpenAI Services Agreement, §§4.1 to 4.4
+openai.com/policies/services-agreement
+
+Quaternius, Universal Animation Libraries 1 and 2
+quaternius.com/packs/universalanimationlibrary.html · quaternius.com/packs/universalanimationlibrary2.html
+
+Creative Commons, CC0 1.0 Universal
+creativecommons.org/publicdomain/zero/1.0/
+
+Adobe, Mixamo FAQ and distribution examples
+helpx.adobe.com/creative-cloud/faq/mixamo-faq.html · community.adobe.com/questions-696/mixamo-faq-licensing-royalties-ownership-eula-and-tos-589400
+
+VRM Public License 1.0, §§1 and 3
+vrm.dev/en/licenses/1.0/
+
+Steamworks, Content Survey, part 3
+partner.steamgames.com/doc/gettingstarted/contentsurvey
