@@ -1,0 +1,26 @@
+Almighty | Free game samples | CC0 1.0 Universal | 2026-12-31
+
+O-mega Enterprise, Inc. · Terms of Service, section 8
+https://almighty.you/legal/terms#game-characters
+
+The Fox adventurer, Silver mage and Dwarf blacksmith game samples (the -game.glb and -game.fbx files and the GLB in their sample projects) are released under CC0 1.0. You may edit and distribute them commercially without credit. Other formats, including free VRM avatars, have their own terms. The separate game license covers a character you buy.
+
+Fox adventurer
+https://almighty.you/samples/avatars/fox-game.glb
+https://almighty.you/samples/avatars/fox-game.fbx
+
+Silver mage
+https://almighty.you/samples/avatars/mage-game.glb
+https://almighty.you/samples/avatars/mage-game.fbx
+
+Dwarf blacksmith
+https://almighty.you/samples/avatars/dwarf-game.glb
+https://almighty.you/samples/avatars/dwarf-game.fbx
+
+The instant game maker fits motions from Quaternius’s Universal Animation Libraries 1 and 2 to the rig. CC0 1.0 allows commercial use, editing and distribution of those motions without credit. Mixamo-style joint names are a naming convention. These clips do not come from Adobe.
+
+CC0 1.0 Universal applies to the rights we can give. It does not waive anyone else's trademark, privacy or publicity rights.
+
+creativecommons.org/publicdomain/zero/1.0/legalcode
+
+For a character you buy, see https://almighty.you/game-character-license
