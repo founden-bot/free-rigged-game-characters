@@ -1,0 +1,31 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://character.glb" id="1_model"]
+[ext_resource type="Script" path="res://stage.gd" id="2_script"]
+
+[node name="Stage" type="Node3D"]
+script = ExtResource("2_script")
+
+[node name="Character" parent="." instance=ExtResource("1_model")]
+
+[node name="Camera" type="Camera3D" parent="."]
+current = true
+fov = 40.0
+
+[node name="Key" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-35, 38, 0)
+light_energy = 1.4
+
+[node name="Fill" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-20, -68, 0)
+light_energy = 0.9
+
+[node name="Rim" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-30, 165, 0)
+light_energy = 1.1
+
+[node name="Interface" type="CanvasLayer" parent="."]
+[node name="Caption" type="Label" parent="Interface"]
+offset_left = 18.0
+offset_top = 15.0
+theme_override_colors/font_shadow_color = Color(0,0,0,1)
