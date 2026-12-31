@@ -1,72 +1,53 @@
-# Free rigged game characters: Orc Cook and War Boar (CC0)
+# Free rigged game characters: CC0 GLB, FBX & Runnable Godot 4 Project
 
-Two rigged, animated, textured 3D characters, free for any project, commercial ones included (CC0 1.0, no credit needed).
+Five rigged, animated, textured 3D characters, free for any project, commercial games included (**CC0 1.0 Universal**, no credit or royalties needed), plus a verifiable commercial distribution checklist covering Steamworks Content Survey Part 3, Quaternius CC0 animations, Adobe Mixamo limits, and VRM exclusions.
+
+- **Interactive Commercial License Check & Runnable Godot 4 ZIP:** https://almighty.you/game-character-license?utm_source=github&utm_medium=repo&utm_campaign=game_character_license
+- **Full Provenance & Third-Party Clause Breakdown:** [`GAME-LICENSE-AND-PROVENANCE.md`](GAME-LICENSE-AND-PROVENANCE.md)
+- **CC0 Sample Notice:** [`game-samples-CC0.txt`](game-samples-CC0.txt)
+
+![Fox Adventurer CC0 Game Character](images/fox-poster.png)
+
+## Instant-Maker CC0 Game Characters (65 Bones, 10 Quaternius CC0 Moves)
+
+| Character | Skeleton | Animations (CC0 1.0) | Godot 4 Project ZIP (with `asset.json` SHA-256 & `LICENSE.txt`) | Web GLB (Draco) | Unity / Unreal FBX |
+|---|---|---|---|---|---|
+| **Fox Adventurer** | Humanoid, 65 bones | 10 moves (Walk, Jog, Sprint, Jump x3, Idle, Hit, Death, Punch) | [Runnable Godot 4 ZIP](https://almighty.you/game-character-license?utm_source=github&utm_medium=repo&utm_campaign=game_character_license#sample) (`godot4-fox-sample/`) | [fox-game.glb](https://almighty.you/samples/avatars/fox-game.glb) (1.5 MB) | [fox-game.fbx](https://almighty.you/samples/avatars/fox-game.fbx) (8.5 MB) |
+| **Silver Mage** | Humanoid, 65 bones | 10 moves (Quaternius CC0) | [Generate ZIP on /game-characters](https://almighty.you/game-characters?utm_source=github&utm_medium=repo&utm_campaign=game_character_license) | [mage-game.glb](https://almighty.you/samples/avatars/mage-game.glb) (1.5 MB) | [mage-game.fbx](https://almighty.you/samples/avatars/mage-game.fbx) (8.8 MB) |
+| **Dwarf Blacksmith** | Humanoid, 65 bones | 10 moves (Quaternius CC0) | [Generate ZIP on /game-characters](https://almighty.you/game-characters?utm_source=github&utm_medium=repo&utm_campaign=game_character_license) | [dwarf-game.glb](https://almighty.you/samples/avatars/dwarf-game.glb) (1.4 MB) | [dwarf-game.fbx](https://almighty.you/samples/avatars/dwarf-game.fbx) (8.2 MB) |
+
+> **Godot 4.8 note:** The Godot 4 project ZIPs isolate each sparse morph accessor into an exact-length `bufferView` (fixing Godot 4.8 sparse-stream import checks without altering coordinates, textures, or animations) and bundle an uncompressed `character.glb`, `asset.json` (SHA-256 checksum, bone count, clip inventory), and `LICENSE.txt`.
+
+## Low-Poly Custom-Order CC0 Samples (Orc Cook & War Boar)
 
 ![Orc Cook and War Boar](images/orc-and-boar.jpg)
 
 | | Orc Cook | War Boar |
 |---|---|---|
 | Triangles | 8,660 | 7,316 |
-| Skeleton | humanoid, 78 bones | four-legged, 37 bones |
+| Skeleton | Humanoid, 78 bones | Four-legged, 37 bones |
 | Animations | walk, idle, run, attack, hurt | walk (in place) |
 | Textures | PBR 2048 (base colour, normal, roughness/metallic) | PBR 2048 |
 | Files | [`orc-cook/orc-cook.glb`](orc-cook/orc-cook.glb), [`orc-cook/orc-cook.fbx`](orc-cook/orc-cook.fbx) | [`war-boar/war-boar.glb`](war-boar/war-boar.glb), [`war-boar/war-boar.fbx`](war-boar/war-boar.fbx) |
 
-Both face +Z, stand on the ground (y = 0) and are at metre scale. Animations are in place, so root motion comes from your controller.
+## Using Them in Your Engine
 
-Play both in the browser before downloading: https://almighty.you/game-characters
+- **Godot 4**: Open [`godot4-fox-sample/project.godot`](godot4-fox-sample/project.godot) (or download the full ZIP with `character.glb` from `/game-character-license#sample`) and press F5. Use Left/Right arrow keys to cycle all 10 clips and Space to pause.
+- **Unity**: Import the binary FBX 7.4 (textures embedded); extract textures in the Materials tab and the clips come in as animation takes.
+- **Unreal Engine 5**: Import the `.fbx` as a Skeletal Mesh with animations (see `examples/` for our UE5 Python import script).
+- **Roblox Studio / Blender / Three.js / Babylon.js**: Drop-in playback scripts are in `examples/`.
 
-## Using them
+## Verify Rights Before Shipping a Commercial Game
 
-- **Godot 4**: drop the `.glb` into your project. The clips show up in the imported scene's `AnimationPlayer`.
-- **Unity**: import the `.fbx` (binary FBX 7.4, textures embedded); extract textures in the Materials tab and the clips come in as animation takes.
-- **Unreal Engine 5**: import the `.fbx` as a Skeletal Mesh with animations.
-- **Roblox Studio**: use **Import 3D** with the `.glb` or `.fbx` (both are under 10K triangles with embedded PBR textures and a bound skeleton).
-- **Blender**: File > Import > glTF 2.0 (`.glb`), or FBX.
-- **three.js / Babylon.js**: load the `.glb` with `GLTFLoader` or `SceneLoader`; the clips are in `gltf.animations`.
+Before buying or shipping an original AI-generated 3D character, read [`GAME-LICENSE-AND-PROVENANCE.md`](GAME-LICENSE-AND-PROVENANCE.md) or run the interactive release checker at https://almighty.you/game-character-license?utm_source=github&utm_medium=repo&utm_campaign=game_character_license:
 
-## How they were made
+- **Paid characters (Almighty Terms §8):** Worldwide, non-exclusive, royalty-free commercial game distribution for kept FBX, GLB, textures, rig, included CC0 motions, and rendered sprites. No credit or royalties.
+- **Included starter clips:** 10 motions from Quaternius Universal Animation Libraries 1 & 2 (**CC0 1.0**), not Adobe Mixamo.
+- **Extra Mixamo clips:** Allowed in commercial games under Adobe's FAQ, but exclude raw Mixamo files from public repos, asset packs, and mod kits.
+- **VRM files:** Paid VRM exports disable redistribution; ship the paid FBX or GLB in your game build instead.
+- **Steamworks Content Survey (Part 3):** Pre-generated AI artwork disclosure wording included on the license page and inside `LICENSE.txt`.
 
-Each character started as one picture and was turned into a textured, rigged and animated model with [Almighty](https://almighty.you)'s AI 3D pipeline. The meshes are triangulated as generated, not hand-retopologized.
+## Make Your Own Character (See It in 3D First)
 
-More views:
-
-![Orc Cook attack](images/orc-attack.jpg)
-![War Boar](images/boar-side.jpg)
-
-## Need custom characters or props for your game?
-
-- **Done-for-you rigged characters ($29 each, 10 for $299)**: send one picture per character and get textured, rigged, animated GLB + FBX files back within 48 hours: https://almighty.you/game-characters
-- **Generate your own in Almighty Studio ($5 one-time for 3 models, no signup wall)**: direct Stripe checkout, credits valid for 12 months, full GLB, Web GLB, Draco GLB, Mixamo-ready FBX & STL with commercial rights: https://almighty.you/pricing#packs
-- **Free browser 3D file tools**: convert GLB, FBX, OBJ, USDZ, STL, 3MF & VRM, merge Mixamo animations, compress GLBs (runs locally, nothing uploaded): https://almighty.you/tools
-
-## License
-
-[CC0 1.0 Universal](LICENSE). Copy, modify and use them anywhere, including in commercial games, without asking or giving credit.
-
-## Drop-in Engine Playback Scripts
-
-Copy-paste runnable scripts included in `examples/`:
-- **Godot 4 (GDScript):** `examples/godot4/orc_cook.gd` ([full guide](https://almighty.you/guides/import-animated-glb-godot))
-- **Unity (C#):** `examples/unity/OrcCookClipSwitcher.cs` ([full guide](https://almighty.you/guides/import-glb-fbx-unity))
-- **Unreal Engine 5 (Editor Python):** `examples/unreal/import_orc_cook.py` ([full guide](https://almighty.you/guides/import-glb-fbx-unreal-engine))
-- **Roblox Studio (Luau):** `examples/roblox/OrcCookAnimator.luau` ([full guide](https://almighty.you/guides/import-glb-fbx-roblox))
-- **Three.js (TypeScript):** `examples/threejs/loadOrcCook.ts` ([full guide](https://almighty.you/mixamo-three-js))
-- **Babylon.js (TypeScript):** `examples/babylonjs/loadOrcCook.ts` ([full guide](https://almighty.you/guides/import-animated-glb-babylonjs))
-## Free Zero-Upload Browser 3D Tools
-
-Need to inspect, convert, or optimize a 3D model locally in your browser (zero server upload, no account)?
-
-- **[GLB Compressor](https://almighty.you/glb-compressor)**: Draco geometry + WebP texture compression (typically 70% to 90% smaller WebGL downloads)
-- **[Mixamo & FBX to GLB](https://almighty.you/mixamo-to-glb)**: Merge a character FBX with multiple Mixamo animation clips into one animated GLB
-- **[FBX to GLB](https://almighty.you/fbx-to-glb)** & **[GLB to FBX](https://almighty.you/glb-to-fbx)**: Convert rigged, animated models between game engines and the web
-- **[Blender .blend to GLB](https://almighty.you/blend-to-glb)** & **[Source .mdl to GLB](https://almighty.you/mdl-to-glb)**: Open native `.blend` and `.mdl` files right in the browser
-- **[GLB Texture Extractor](https://almighty.you/glb-texture-extractor)**: Inspect and export embedded PBR maps as PNG or ZIP
-- **[All 120+ Free Browser 3D Tools](https://almighty.you/tools)**: CAD (STEP/IGES), 3MF, STL splitter/repair/merger, VRM/PMX avatar tools, and 3D printing calculators
-
-## Character Rigging, Animation & Asset Guides
-
-- [Where to Get Game-Ready 3D Characters, Animations & PBR Textures](https://almighty.you/blog/where-to-get-game-ready-3d-characters-animations-and-pbr-textures)
-- [VRM, PMX & VRChat Avatar Pipeline: Tools, Models & Gear](https://almighty.you/blog/vrm-pmx-and-vrchat-avatar-pipeline-tools-models-and-gear)
-- [GLB Compression, Draco, WebP & CDN Hosting for Three.js and Babylon.js](https://almighty.you/blog/glb-compression-draco-webp-and-cdn-hosting-for-threejs-and-babylonjs)
-- [Blender Cloud GPU Rendering & Asset Pipeline Guide](https://almighty.you/blog/blender-cloud-gpu-rendering-and-asset-pipeline-guide)
+- **Instant rigged game character ($5 only if you keep it; 4 for $15, 10 for $30):** Upload concept art or write a brief, inspect the 65-bone rig and 10 moves first, and pay only if you keep it: https://almighty.you/image-to-game-character?utm_source=github&utm_medium=repo&utm_campaign=game_character_license
+- **Done-for-you low-poly characters ($29, 48h turnaround, custom poly budgets & quadrupeds):** https://almighty.you/game-characters?utm_source=github&utm_medium=repo&utm_campaign=game_character_license
