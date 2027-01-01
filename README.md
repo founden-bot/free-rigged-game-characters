@@ -1,5 +1,8 @@
 # Free rigged game characters: CC0 GLB, FBX & Runnable Godot 4 Project
 
+> **January 2027 & Global Game Jam 2027 Update:** Need a full matching cast of rigged characters (GLB, 65-bone FBX, VRM 1.0/0.x) or automated API generation? Grab the [GGJ 2027 3D Character Cast & REST API Starter Kit](https://github.com/founden-bot/ggj-2027-3d-character-kit), build a [4-character rigged cast ($15, see #1 first)](https://almighty.you/game-jam-3d-characters?utm_source=github&utm_medium=repo&utm_campaign=free_chars_ggj27), or automate batch character & prop generation with the [Almighty 3D REST API](https://almighty.you/ai-3d-api?utm_source=github&utm_medium=repo&utm_campaign=free_chars_ggj27).
+
+
 Five rigged, animated, textured 3D characters, free for any project, commercial games included (**CC0 1.0 Universal**, no credit or royalties needed), plus a verifiable commercial distribution checklist covering Steamworks Content Survey Part 3, Quaternius CC0 animations, Adobe Mixamo limits, and VRM exclusions.
 
 - **Interactive Commercial License Check & Runnable Godot 4 ZIP:** https://almighty.you/game-character-license?utm_source=github&utm_medium=repo&utm_campaign=game_character_license
